@@ -1,0 +1,25 @@
+body{
+    text-align: center;
+}
+
+#board {
+    background-color: lightblue;
+    border-bottom: 20px solid lawngreen;
+}
+
+button{
+    width: 160px;
+    height: 45px;
+    font-size: 18px;
+    font-weight: 600;
+    margin-top: 20px;
+    background-color: lightcoral;
+    color: crimson;
+    border: none;
+    border-radius: 9px;
+}
+
+button:hover{
+    background-color: crimson;
+    color: white;
+}
